@@ -26,4 +26,4 @@ No moderator status is needed to propose a correction.
 - [`yellow-book.md`](yellow-book.md) — source of the start-here megathread,
   kept in sync with the live post.
 
-License: to be decided before this repository is made public.
+Repository content is licensed under [CC BY 4.0](LICENSE).
