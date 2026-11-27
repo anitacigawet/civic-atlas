@@ -14,15 +14,14 @@ Please keep in mind that these simply describe the platform, not the data's lice
 
 ## 🤖 MCP & AI-agent access
 
-What an AI agent — or you — can query or host data through.
+Data sources, datasets, and MCP servers for an AI agent to work with (MCP stands for Model Context Protocol, a standard for connecting AI agents to tools and data sources).
 
 | Service | What agents get | Access |
 |---|---|---|
 | [Civic Tech Field Guide](https://civictech.guide/build) | Civic-tech directory; no-key API + hosted MCP | 🟢 No account |
-| [Google Data Commons](https://docs.datacommons.org/mcp/) | Statistical knowledge graph; MCP, REST/Python/Pandas, CSV, BigQuery | 🟢 Free key |
+| [Google Data Commons](https://docs.datacommons.org/mcp/run_tools.html) | Query public statistics by place and topic through its hosted MCP server | 🟢 Free API key |
 | [Hugging Face Hub](https://huggingface.co/docs/hub/datasets-adding) | Dataset hosting + APIs; [official MCP](https://huggingface.co/docs/hub/en/agents-mcp) | 🟢 Free account to publish |
 | [Kaggle](https://www.kaggle.com/docs/datasets) | Dataset hosting + CLI/API; [official MCP](https://www.kaggle.com/docs/mcp) | 🟢 Free account |
-| [GitHub](https://github.com/) | Repo hosting + APIs; [official MCP server](https://github.com/github/github-mcp-server) (OAuth/token) | 🟢 Free account |
 | [Katzilla](https://katzilla.dev/docs) | Live government-data layer; REST, SDKs, MCP, A2A | 🟡 1,000 calls/mo free, then $49+/mo |
 
 *A listing here doesn't mean any AI model trained on the data — hosting, indexing, and training are three different things.*
