@@ -37,7 +37,7 @@ Data sources, datasets, and MCP servers for an AI agent to work with (MCP stands
 | [OECD Data Explorer](https://data-explorer.oecd.org/) | Economic/social/environmental statistics; SDMX |
 | [IMF Data](https://data.imf.org/en) | Macro & financial statistics; SDMX |
 | [Humanitarian Data Exchange](https://data.humdata.org/) | Humanitarian datasets; CKAN API (vetted orgs contribute) |
-| [WHO World Health Data Hub](https://data.who.int/) | Global health indicators & downloads (API in transition) |
+| [WHO World Health Data Hub](https://data.who.int/) | Global health indicators and downloads. See [WHO's OData migration notes](https://www.who.int/data/gho/legacy?target=DATASOURCE) for API access. |
 | [FAOSTAT](https://www.fao.org/faostat/) | Food & agriculture for countries/territories; API, bulk |
 | [UNdata](https://data.un.org/) | Aggregated official statistics (partly legacy) |
 
@@ -199,7 +199,7 @@ Each link goes to the country's main official open-data portal. Bosnia & Herzego
 
 | Kind | Examples |
 |---|---|
-| Data products | [Open States](https://docs.openstates.org/) · [Council Data Project](https://councildataproject.org/) · [TheyWorkForYou](https://data.mysociety.org/datasets/theyworkforyou-api/) |
+| Data products | [Open States](https://docs.openstates.org/) · [Council Data Project](https://councildataproject.org/) · [TheyWorkForYou](https://data.mysociety.org/datasets/theyworkforyou-api/) · [Global Data Tracker](https://globaldatatracker.com/) *(community-submitted)* |
 | Reusable platforms | [Decidim](https://decidim.org/) · [Polis](https://compdemocracy.org/) · [Alaveteli](https://www.alaveteli.org/about/) · [FixMyStreet](https://fixmystreet.org/) |
 | Programs | [Documenters Network](https://www.documenters.org/about/) · [Chi Hack Night projects](https://chihacknight.org/projects) |
 
