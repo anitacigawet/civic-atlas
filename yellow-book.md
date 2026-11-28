@@ -18,11 +18,9 @@ Data sources, datasets, and MCP servers for an AI agent to work with (MCP stands
 
 | Service | What agents get | Access |
 |---|---|---|
-| [Civic Tech Field Guide](https://civictech.guide/build) | Civic-tech directory; no-key API + hosted MCP | 🟢 No account |
+| [Civic Tech Field Guide](https://civictech.guide/build) | Search civic-tech projects by country or topic through MCP or REST | 🟢 No key for public queries |
 | [Google Data Commons](https://docs.datacommons.org/mcp/run_tools.html) | Query public statistics by place and topic through its hosted MCP server | 🟢 Free API key |
-| [Hugging Face Hub](https://huggingface.co/docs/hub/datasets-adding) | Dataset hosting + APIs; [official MCP](https://huggingface.co/docs/hub/en/agents-mcp) | 🟢 Free account to publish |
-| [Kaggle](https://www.kaggle.com/docs/datasets) | Dataset hosting + CLI/API; [official MCP](https://www.kaggle.com/docs/mcp) | 🟢 Free account |
-| [Katzilla](https://katzilla.dev/docs) | Live government-data layer; REST, SDKs, MCP, A2A | 🟡 1,000 calls/mo free, then $49+/mo |
+| [Katzilla](https://katzilla.dev/docs) | Search U.S. government datasets and retrieve indexed data through MCP or REST | 🟡 1,000 calls/month free. Live scraping and PDF parsing require a paid plan starting at $49/month. |
 
 *A listing here doesn't mean any AI model trained on the data — hosting, indexing, and training are three different things.*
 
