@@ -16,11 +16,11 @@ Please keep in mind that these simply describe the platform, not the data's lice
 
 Data sources, datasets, and MCP servers for an AI agent to work with (MCP stands for Model Context Protocol, a standard for connecting AI agents to tools and data sources).
 
-| Service | What agents get | Access |
-|---|---|---|
-| [Civic Tech Field Guide](https://civictech.guide/build) | Search civic-tech projects by country or topic through MCP or REST | 🟢 No key for public queries |
-| [Google Data Commons](https://docs.datacommons.org/mcp/run_tools.html) | Query public statistics by place and topic through its hosted MCP server | 🟢 Free API key |
-| [Katzilla](https://katzilla.dev/docs) | Search U.S. government datasets and retrieve indexed data through MCP or REST | 🟡 1,000 calls/month free. Live scraping and PDF parsing require a paid plan starting at $49/month. |
+| Service | Source role | What agents get | Access |
+|---|---|---|---|
+| [Civic Tech Field Guide](https://civictech.guide/build) | Original publisher of its directory | Search civic-tech projects by country or topic through MCP or REST | 🟢 No key for public queries |
+| [Google Data Commons](https://docs.datacommons.org/mcp/run_tools.html) | Aggregator | Query public statistics by place and topic through its hosted MCP server | 🟢 Free API key |
+| [Katzilla](https://katzilla.dev/docs) | Access service | Search U.S. government datasets and retrieve indexed data through MCP or REST | 🟡 1,000 calls/month free. Live scraping and PDF parsing require a paid plan starting at $49/month. |
 
 *A listing here doesn't mean any AI model trained on the data — hosting, indexing, and training are three different things.*
 
@@ -46,7 +46,7 @@ Data sources, datasets, and MCP servers for an AI agent to work with (MCP stands
 | Source | Free tier | Paid |
 |---|---|---|
 | [data.world](https://data.world/product/community/) | 3 private datasets, 100 MB each, 1 GB total | Enterprise governance & limits |
-| [OpenAlex](https://openalex.org/) | $1/day of API usage free | Pay-as-you-go, annual plans |
+| [OpenAlex](https://openalex.org/) | $1/day of API usage with a free key. [Free quarterly snapshot](https://help.openalex.org/access/snapshot/). | Pay-as-you-go, annual plans |
 | [OpenCorporates](https://opencorporates.com/) | Free web use for personal/public-benefit work | API & commercial licenses |
 
 ### 🔴 Paywall / mixed — payment, contract, or sponsor usually required
@@ -103,7 +103,7 @@ Each link goes to the country's main official open-data portal. Bosnia & Herzego
 | Sweden | [dataportal.se](https://www.dataportal.se/en) |
 | Switzerland | [opendata.swiss](https://opendata.swiss/en/) |
 | Ukraine | [data.gov.ua](https://data.gov.ua/en) |
-| United Kingdom | [data.gov.uk](https://www.data.gov.uk/) |
+| United Kingdom | [National Data Library](https://www.data.gov.uk/) |
 
 ### Americas
 
