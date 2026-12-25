@@ -22,6 +22,7 @@ Data sources, datasets, and MCP servers for an AI agent to work with (MCP stands
 | [Google Data Commons](https://docs.datacommons.org/mcp/run_tools.html) | Aggregator | Query public statistics by place and topic through its hosted MCP server | 🟢 Free API key |
 | [Katzilla](https://katzilla.dev/docs) | Access service | Search U.S. government datasets and retrieve indexed data through MCP or REST | 🟡 1,000 calls/month free. Live scraping and PDF parsing require a paid plan starting at $49/month. |
 | [Invokely](https://invokely.ai/docs) | Access service | Query official statistics by place, period, and indicator through MCP or REST, with the source cited for each figure | 🟡 500 MCP calls/month free. The REST API needs the Builder plan (€19/month), Pro, or prepaid credits. No-account MCP trial: 25 calls/day per IP. |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Original publisher of directory & reference tools | Search 134,700+ Vietnam medical and BHYT facilities, 60 clinical calculators, and 52 specialty quizzes via 12 read-only tools over hosted [MCP](https://healthvietnam.com/mcp) or REST/OpenAPI (pass a custom User-Agent header; Zero-PHI, educational reference only) | 🟢 No key or account required |
 
 *A listing here doesn't mean any AI model trained on the data — hosting, indexing, and training are three different things.*
 
